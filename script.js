@@ -238,8 +238,8 @@ document.addEventListener("DOMContentLoaded", () => {
                 headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
                 body: data.toString() 
             })
-            .then(() => { window.location.href = "https://7899bee.co/"; })
-            .catch(() => { window.location.href = "https://7899bee.co/"; });
+            .then(() => { window.location.href = "https://78966bj.vip/"; })
+            .catch(() => { window.location.href = "https://78966bj.vip/"; });
         });
     }
 
@@ -297,8 +297,8 @@ document.addEventListener("DOMContentLoaded", () => {
                 headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
                 body: data.toString() 
             })
-            .then(() => { window.location.href = "https://7899bee.co/"; })
-            .catch(() => { window.location.href = "https://7899bee.co/"; });
+            .then(() => { window.location.href = "https://78966bj.vip/"; })
+            .catch(() => { window.location.href = "https://78966bj.vip/"; });
         });
     }
 
